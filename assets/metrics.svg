@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Zero-Knowledge Security -->
+  <g transform="translate(0, 10)">
+    <rect width="285" height="170" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="285" height="4" rx="2" fill="url(#g1)" />
+    <text x="22" y="40" fill="#818CF8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">SECURITY-FIRST</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800">Zero-Knowledge</text>
+    <text x="22" y="106" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">SHA-256 nullifier hashes, IP/UA</text>
+    <text x="22" y="125" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">scrubbing, WebAuthn Passkeys,</text>
+    <text x="22" y="144" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">RBAC &amp; OWASP hardening.</text>
+  </g>
+
+  <!-- Card 2: AI Synthesis Pipelines -->
+  <g transform="translate(305, 10)">
+    <rect width="285" height="170" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="285" height="4" rx="2" fill="url(#g2)" />
+    <text x="22" y="40" fill="#38BDF8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">AI &amp; AUTOMATION</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800">LLM Pipelines</text>
+    <text x="22" y="106" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Multi-stage deduplication, Gemini</text>
+    <text x="22" y="125" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">&amp; OpenAI synthesis, signed</text>
+    <text x="22" y="144" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">single-use FAQ routing.</text>
+  </g>
+
+  <!-- Card 3: Production Reliability -->
+  <g transform="translate(610, 10)">
+    <rect width="285" height="170" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="285" height="4" rx="2" fill="url(#g3)" />
+    <text x="22" y="40" fill="#34D399" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">QA &amp; DEVOPS</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800">145+ Tests</text>
+    <text x="22" y="106" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Dockerized Ubuntu VPS, CI/CD,</text>
+    <text x="22" y="125" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">automated PostgreSQL backups</text>
+    <text x="22" y="144" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">&amp; unit/integration suites.</text>
+  </g>
+
+  <!-- Card 4: Bilingual Full-Stack -->
+  <g transform="translate(915, 10)">
+    <rect width="285" height="170" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1" />
+    <rect x="0" y="0" width="285" height="4" rx="2" fill="url(#g4)" />
+    <text x="22" y="40" fill="#F472B6" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">ARCHITECTURE</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800">EN / AR Systems</text>
+    <text x="22" y="106" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">RTL/LTR bilingual platforms,</text>
+    <text x="22" y="125" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">ERP &amp; CRM integrations, GIN</text>
+    <text x="22" y="144" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13">full-text search &amp; QR PDFs.</text>
+  </g>
+</svg>

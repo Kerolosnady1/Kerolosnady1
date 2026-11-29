@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" fill="none">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="130" rx="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="130" fill="url(#footBg)" />
+    <rect x="0" y="0" width="1200" height="3" fill="url(#footAccent)" />
+    <text x="600" y="56" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="22" font-weight="700">
+      Turning Institutional Bottlenecks into Scalable, Security-First Software
+    </text>
+    <text x="600" y="88" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14">
+      Open to Senior Full-Stack Roles, Technical Leadership &amp; High-Impact Freelance Architecture
+    </text>
+  </g>
+</svg>
